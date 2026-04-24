@@ -3,7 +3,10 @@ import pandas as pd
 from collections import defaultdict
 
 # Sample corpus
-text = "the king loves the queen and the queen loves the king"
+text = "The vibrant, emerald hummingbird darts swiftly between the fragrant, crimson blossoms of a secluded tropical garden. " \
+"Nearby, a curious tabby cat crouches silently in the tall grass, its golden eyes fixed on the tiny bird’s rhythmic, frantic movements. " \
+"High above, a solitary eagle glides effortlessly across the vast, sapphire sky, casting a fleeting shadow over the peaceful landscape. " \
+"Every creature in this lush ecosystem plays a vital role, from the smallest buzzing insect to the ancient, towering oaks that have stood as silent witnesses to the changing seasons for centuries."
 tokens = text.lower().split()
 
 window_size = 2
